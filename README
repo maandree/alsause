@@ -6,7 +6,7 @@ SYNPOSIS
 
 DESCRIPTION
 	The alsause utility lists all ALSA PCM devices or sets, either for the
-	user or for a program it starts, the default ALSA PCM de vice.
+	user or for a program it starts, the default ALSA PCM device.
 
 	No options or operands are specified, alsause will list all ALSA PCM
 	devices, otherwise it will set the default ALSA PCM device.

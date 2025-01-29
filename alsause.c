@@ -1,11 +1,39 @@
 /* See LICENSE file for copyright and license details. */
 #include <sys/mount.h>
+#ifndef OPEN_TREE_CLONE
+# define MISSING_OPEN_TREE
+#endif
+#ifndef MOVE_MOUNT_F_EMPTY_PATH
+# define MISSING_MOVE_MOUNT
+#endif
+#if defined(MISSING_OPEN_TREE) || defined(MISSING_MOVE_MOUNT)
+# include <linux/mount.h>
+# include <sys/syscall.h>
+#endif
 #include <sched.h>
 #include <alsa/asoundlib.h>
 #include <libsimple.h>
 #include <libsimple-arg.h>
 
 NUSAGE(125, "[(-r | name | card:device) [command [argument] ...]]");
+
+
+#ifdef MISSING_OPEN_TREE_CLONE
+static int
+open_tree(int dirfd, const char *path, int flags)
+{
+	return syscall(SYS_open_tree, dirfd, path, flags);
+}
+#endif
+
+
+#ifdef MISSING_MOVE_MOUNT
+static int
+move_mount(int dirfd1, const char *path1, int dirfd2, const char *path2, int flags)
+{
+	return syscall(SYS_move_mount, dirfd1, path1, dirfd2, path2, flags);
+}
+#endif
 
 
 static char *

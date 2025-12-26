@@ -55,4 +55,4 @@ EXIT STATUS
 	127    The utility specified by command could not be found.
 
 SEE ALSO
-	None.
+	galsause(1)

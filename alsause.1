@@ -17,7 +17,7 @@ utility lists all ALSA PCM devices or
 sets, either for the user or for a program
 it starts, the default ALSA PCM device.
 .PP
-No options or operands are specified,
+If no options or operands are specified,
 .B alsause
 will list all ALSA PCM devices, otherwise
 it will set the default ALSA PCM device.
@@ -41,7 +41,7 @@ The following option is supported:
 Remove the user-specified default ALSA PCM device,
 falling back to the system-wide default ALSA PCM device.
 .SH OPERANDS
-The following operands shall be supported:
+The following operands are supported:
 .TP
 .IR card : device
 The card number and device number to use as the default
@@ -94,7 +94,7 @@ Otherwise, the
 .B alsause
 utility does not write to standard output.
 .SH STDERR
-The standard error shall be used only for diagnostic messages.
+The standard error is only used for diagnostic messages.
 .SH OUTPUT FILES
 If the the default ALSA PCM device is set, the
 .B alsause

@@ -8,7 +8,7 @@ DESCRIPTION
 	The alsause utility lists all ALSA PCM devices or sets, either for the
 	user or for a program it starts, the default ALSA PCM device.
 
-	No options or operands are specified, alsause will list all ALSA PCM
+	If no options or operands are specified, alsause will list all ALSA PCM
 	devices, otherwise it will set the default ALSA PCM device.
 
 	If command is specified, alsause will run that command with the default
@@ -24,7 +24,7 @@ OPTIONS
 		to the system-wide default ALSA PCM device.
 
 OPERANDS
-	The following operands shall be supported:
+	The following operands are supported:
 
 	card:device
 		The card number and device number to use as the default ALSA PCM

@@ -1,7 +1,7 @@
 NAME
 	alsause - Set default ALSA PCM device
 
-SYNPOSIS
+SYNOPSIS
 	alsause [(-r | name | card:device) [command [argument] ...]]
 
 DESCRIPTION
@@ -12,7 +12,7 @@ DESCRIPTION
 	devices, otherwise it will set the default ALSA PCM device.
 
 	If command is specified, alsause will run that command with the default
-	ALSA PCM device set only for that process and it's child processes.
+	ALSA PCM device set only for that process and its child processes.
 
 OPTIONS
 	The alsause utility conforms to the Base Definitions volume of
